@@ -1,1 +1,1 @@
-Welcome to the tetris wiki!
+The tetris code is build on STM32.
